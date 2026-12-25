@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<configuration>
+    <input>
+        <net-file value="../../network/hadapsar_final.net.xml"/>
+        <route-files value="composition_routes_sorted.rou.xml"/>
+    </input>
+
+    <output>
+        <tripinfo-output value="composition_tripinfo.xml"/>
+        <tripinfo-output.write-unfinished value="true"/>
+    </output>
+
+    <time>
+        <begin value="0"/>
+        <end value="3600"/>
+    </time>
+
+    <processing>
+        <time-to-teleport value="300"/>
+    </processing>
+</configuration>

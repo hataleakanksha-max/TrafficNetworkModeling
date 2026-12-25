@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<routes>
+
+    <trip id="test_motorcycle_01" type="motorcycle" depart="0" from="-217659245#0" to="-106496673#2"/>
+    <trip id="test_motorcycle_02" type="motorcycle" depart="20" from="1557566083#2" to="106496501#0"/>
+    <trip id="test_motorcycle_03" type="motorcycle" depart="40" from="-668790058#2" to="-23027952#11"/>
+    <trip id="test_motorcycle_04" type="motorcycle" depart="60" from="-217659218" to="-159814254#0"/>
+    <trip id="test_auto_05" type="auto" depart="80" from="23027952#11" to="-1118558088"/>
+    <trip id="test_auto_06" type="auto" depart="100" from="-1118553506" to="-159814254#3"/>
+    <trip id="test_auto_07" type="auto" depart="120" from="-53349701#4" to="106496495#2"/>
+    <trip id="test_auto_08" type="auto" depart="140" from="476628824" to="-1118551402"/>
+    <trip id="test_car_09" type="car" depart="160" from="-296212936" to="23027952#1"/>
+    <trip id="test_car_10" type="car" depart="180" from="-53349701#5" to="295695860#10"/>
+    <trip id="test_car_11" type="car" depart="200" from="1557566083#4" to="-106496495#3"/>
+    <trip id="test_car_12" type="car" depart="220" from="-256164023#2" to="23027952#11"/>
+    <trip id="test_car_13" type="car" depart="240" from="159814254#0" to="1557566083#4"/>
+    <trip id="test_car_14" type="car" depart="260" from="-23027952#9" to="-53349701#3"/>
+    <trip id="test_bus_15" type="bus" depart="280" from="158252721#8" to="-217659218"/>
+    <trip id="test_bus_16" type="bus" depart="300" from="-159814254#3" to="217659245#0"/>
+    <trip id="test_bus_17" type="bus" depart="320" from="-190161627#1" to="214062136#2"/>
+    <trip id="test_truck_18" type="truck" depart="340" from="159814254#2" to="1557566079"/>
+    <trip id="test_truck_19" type="truck" depart="360" from="-1557566083#5" to="295695860#3"/>
+    <trip id="test_truck_20" type="truck" depart="380" from="-23027940#5" to="217659244#3"/>
+
+</routes>

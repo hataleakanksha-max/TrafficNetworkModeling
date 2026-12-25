@@ -1,0 +1,269 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2026-09-18T15:21:44.135808+05:30 by Eclipse SUMO netconvert 1.27.1
+<netconvertConfiguration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/netconvertConfiguration.xsd">
+
+    <input>
+        <sumo-net-file value="network\hadapsar_final.net.xml"/>
+    </input>
+
+    <output>
+        <plain-output-prefix value="network\lane_reduction_plain"/>
+    </output>
+
+    <processing>
+        <geometry.min-radius.fix.railways value="false"/>
+        <geometry.avoid-overlap value="false"/>
+        <geometry.max-grade.fix value="false"/>
+        <offset.disable-normalization value="true"/>
+        <lefthand value="1"/>
+    </processing>
+
+    <junctions>
+        <no-turnarounds value="true"/>
+    </junctions>
+
+</netconvertConfiguration>
+-->
+
+<nodes version="1.20" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/nodes_file.xsd">
+    <location netOffset="-384190.45,-2045130.47" convBoundary="0.00,911.94,2823.27,2943.36" origBoundary="73.784689,18.444627,73.987073,18.520127" projParameter="+proj=utm +zone=43 +ellps=WGS84 +datum=WGS84 +units=m +no_defs"/>
+
+    <node id="10228102668" x="903.37" y="1389.06" type="right_before_left"/>
+    <node id="10228102672" x="926.19" y="1409.99" type="priority"/>
+    <node id="10228102676" x="888.81" y="1411.42" type="priority"/>
+    <node id="10228166477" x="973.14" y="1760.11" type="priority"/>
+    <node id="10228166483" x="1123.00" y="1644.89" type="priority"/>
+    <node id="10228166513" x="937.99" y="1801.51" type="right_before_left"/>
+    <node id="10228179920" x="951.64" y="1813.03" type="right_before_left"/>
+    <node id="10228179921" x="899.31" y="1694.57" type="priority"/>
+    <node id="10228179926" x="891.91" y="1774.18" type="priority"/>
+    <node id="10228179927" x="938.77" y="1728.15" type="priority"/>
+    <node id="10230122702" x="953.73" y="1463.64" type="priority"/>
+    <node id="10230122706" x="948.09" y="1625.94" type="priority"/>
+    <node id="10230122709" x="1146.38" y="1419.21" type="priority"/>
+    <node id="10230122710" x="1238.93" y="1449.85" type="right_before_left"/>
+    <node id="10230122711" x="1265.81" y="1473.70" type="priority"/>
+    <node id="10230122712" x="1191.55" y="1500.55" type="right_before_left"/>
+    <node id="10230122713" x="1224.69" y="1531.26" type="priority"/>
+    <node id="10230175542" x="1504.98" y="2377.87" type="priority"/>
+    <node id="10230175544" x="1300.55" y="2336.44" type="priority"/>
+    <node id="10230175546" x="1241.15" y="2322.22" type="priority"/>
+    <node id="10230175548" x="1597.46" y="2309.22" type="priority"/>
+    <node id="10230192317" x="1767.18" y="1735.68" type="priority"/>
+    <node id="10230192318" x="1834.89" y="1694.98" type="right_before_left"/>
+    <node id="10230192321" x="1839.67" y="1593.12" type="priority"/>
+    <node id="10230192322" x="1634.29" y="1729.40" type="priority"/>
+    <node id="10230192324" x="1552.17" y="1644.00" type="priority"/>
+    <node id="10230192326" x="1614.46" y="1797.75" type="priority"/>
+    <node id="10230192327" x="1515.77" y="1746.68" type="priority"/>
+    <node id="10230192328" x="1542.59" y="1760.56" type="right_before_left"/>
+    <node id="10230192329" x="1534.76" y="1776.22" type="priority"/>
+    <node id="10230192330" x="1557.19" y="1795.94" type="priority"/>
+    <node id="10230192332" x="1473.39" y="1884.87" type="priority"/>
+    <node id="10230192334" x="1525.55" y="1799.88" type="priority"/>
+    <node id="10230192335" x="1445.09" y="1864.09" type="priority"/>
+    <node id="10230192336" x="1478.30" y="1806.00" type="priority"/>
+    <node id="10230192337" x="1429.45" y="1888.32" type="priority"/>
+    <node id="10230192338" x="1432.40" y="1883.77" type="right_before_left"/>
+    <node id="10230192339" x="1480.98" y="1910.20" type="priority"/>
+    <node id="10230192341" x="1438.24" y="1804.19" type="priority"/>
+    <node id="10230192342" x="1411.83" y="1700.80" type="priority"/>
+    <node id="10230192343" x="1469.74" y="1729.15" type="priority"/>
+    <node id="10230192344" x="1458.83" y="1622.82" type="priority"/>
+    <node id="10230192345" x="1522.55" y="1649.52" type="priority"/>
+    <node id="10230192346" x="1500.22" y="1567.63" type="priority"/>
+    <node id="10230192348" x="1504.73" y="1602.32" type="priority"/>
+    <node id="10230192349" x="1520.82" y="1540.73" type="priority"/>
+    <node id="10230192351" x="1569.57" y="1569.26" type="priority"/>
+    <node id="10230192352" x="1514.50" y="1549.81" type="priority"/>
+    <node id="10230192353" x="1479.22" y="1545.70" type="right_before_left"/>
+    <node id="10230192357" x="1416.73" y="1632.77" type="right_before_left"/>
+    <node id="10230192358" x="1407.02" y="1645.11" type="right_before_left"/>
+    <node id="10230192359" x="1397.02" y="1647.95" type="right_before_left"/>
+    <node id="10230192361" x="1419.37" y="1685.34" type="priority"/>
+    <node id="10230192362" x="1427.87" y="1669.24" type="priority"/>
+    <node id="10230192363" x="1376.03" y="1569.53" type="right_before_left"/>
+    <node id="10230192367" x="1399.99" y="1561.97" type="priority"/>
+    <node id="10230192368" x="1424.18" y="1553.25" type="priority"/>
+    <node id="10230192369" x="1330.30" y="1584.21" type="priority"/>
+    <node id="10230192370" x="1364.47" y="1573.24" type="right_before_left"/>
+    <node id="10230192372" x="1260.83" y="1692.98" type="right_before_left"/>
+    <node id="10230192378" x="1380.25" y="1672.16" type="priority"/>
+    <node id="10230192388" x="1522.01" y="1319.74" type="priority"/>
+    <node id="10230192389" x="1437.16" y="1377.85" type="right_before_left"/>
+    <node id="10230192390" x="1510.22" y="1360.39" type="priority"/>
+    <node id="10230198311" x="1623.05" y="1633.65" type="priority"/>
+    <node id="10230198313" x="1683.80" y="1621.32" type="priority"/>
+    <node id="10230198315" x="1671.15" y="1570.31" type="priority"/>
+    <node id="10230198316" x="1630.94" y="1578.92" type="right_before_left"/>
+    <node id="10230221217" x="1641.85" y="1630.76" type="right_before_left"/>
+    <node id="10230221220" x="1814.25" y="1467.47" type="priority"/>
+    <node id="10230221222" x="1849.41" y="1401.85" type="priority"/>
+    <node id="10230221223" x="1798.38" y="1395.80" type="priority"/>
+    <node id="10230221224" x="1801.89" y="1412.09" type="right_before_left"/>
+    <node id="10230221225" x="1911.00" y="1370.56" type="priority"/>
+    <node id="10230221226" x="1919.75" y="1409.62" type="priority"/>
+    <node id="10230221227" x="1929.18" y="1366.49" type="priority"/>
+    <node id="10230221228" x="1922.16" y="1337.71" type="priority"/>
+    <node id="10230221229" x="1966.99" y="1357.06" type="priority"/>
+    <node id="10230221232" x="1966.67" y="1395.03" type="priority"/>
+    <node id="10230221235" x="1987.68" y="1523.08" type="priority"/>
+    <node id="10230221237" x="1957.38" y="1569.86" type="priority"/>
+    <node id="10230221245" x="1658.65" y="1987.43" type="right_before_left"/>
+    <node id="10230221248" x="1594.54" y="1960.97" type="right_before_left"/>
+    <node id="10230221252" x="1566.44" y="2151.30" type="priority"/>
+    <node id="10230221253" x="1425.92" y="1953.43" type="priority"/>
+    <node id="10230221254" x="1489.60" y="1984.03" type="priority"/>
+    <node id="10230221255" x="1390.57" y="2032.76" type="priority"/>
+    <node id="10230221256" x="1443.50" y="2062.21" type="priority"/>
+    <node id="10230221257" x="1432.40" y="2056.04" type="right_before_left"/>
+    <node id="10230221259" x="1481.19" y="1998.28" type="priority"/>
+    <node id="10230221260" x="1318.92" y="2111.77" type="priority"/>
+    <node id="10230221265" x="1431.21" y="2083.03" type="priority"/>
+    <node id="10230221266" x="1267.50" y="1998.03" type="priority"/>
+    <node id="10230221267" x="1321.66" y="2027.56" type="priority"/>
+    <node id="10230221268" x="1287.50" y="1956.94" type="priority"/>
+    <node id="10230221269" x="1367.24" y="2001.36" type="priority"/>
+    <node id="10230221270" x="1309.46" y="1969.17" type="right_before_left"/>
+    <node id="10230221273" x="1338.35" y="1852.46" type="priority"/>
+    <node id="10230221274" x="1269.67" y="1875.75" type="priority"/>
+    <node id="10230221275" x="1316.47" y="1897.42" type="priority"/>
+    <node id="10230221276" x="1255.74" y="1927.80" type="priority"/>
+    <node id="10230221277" x="1293.51" y="1944.60" type="priority"/>
+    <node id="10230221278" x="1095.38" y="2125.80" type="priority"/>
+    <node id="10230221279" x="1169.55" y="2195.94" type="priority"/>
+    <node id="10230221280" x="959.55" y="2234.59" type="priority"/>
+    <node id="10230221281" x="941.26" y="2218.83" type="right_before_left"/>
+    <node id="10230221290" x="879.50" y="2146.82" type="priority"/>
+    <node id="10230221291" x="923.40" y="2236.06" type="priority"/>
+    <node id="10241581084" x="2290.99" y="1569.48" type="priority"/>
+    <node id="10982315661" x="931.03" y="1574.44" type="priority"/>
+    <node id="10982331633" x="905.98" y="1700.29" type="priority"/>
+    <node id="10982331636" x="900.35" y="1737.08" type="priority"/>
+    <node id="10988687475" x="1889.79" y="1466.54" type="priority"/>
+    <node id="10988687476" x="1898.58" y="1501.37" type="priority"/>
+    <node id="10988687477" x="1895.33" y="1488.52" type="right_before_left"/>
+    <node id="10988687478" x="1879.08" y="1491.64" type="priority"/>
+    <node id="10988834673" x="1913.59" y="1461.08" type="priority"/>
+    <node id="10988834674" x="1923.10" y="1511.80" type="priority"/>
+    <node id="10988834675" x="1919.13" y="1490.60" type="right_before_left"/>
+    <node id="10988834676" x="1902.07" y="1494.44" type="priority"/>
+    <node id="11001283833" x="926.53" y="1740.25" type="priority"/>
+    <node id="11337740025" x="2033.59" y="1412.07" type="priority"/>
+    <node id="11989920391" x="1748.35" y="1407.01" type="priority"/>
+    <node id="11989920396" x="1795.60" y="1474.37" type="priority"/>
+    <node id="1225150067" x="1637.17" y="1713.64" type="priority"/>
+    <node id="1225150068" x="1631.30" y="1740.11" type="priority"/>
+    <node id="1225150386" x="1575.78" y="1450.83" type="priority"/>
+    <node id="1225150941" x="1790.50" y="1706.17" type="priority"/>
+    <node id="1225150944" x="1828.61" y="1579.63" type="priority"/>
+    <node id="1225151122" x="1708.30" y="1415.98" type="priority"/>
+    <node id="1225151197" x="1764.74" y="1495.26" type="priority"/>
+    <node id="1225151261" x="2007.38" y="1439.55" type="priority"/>
+    <node id="1225152026" x="1311.73" y="2477.88" type="priority"/>
+    <node id="1225154341" x="883.11" y="1939.74" type="priority"/>
+    <node id="1225155320" x="765.07" y="1586.06" type="priority"/>
+    <node id="1225155532" x="816.82" y="1625.22" type="priority"/>
+    <node id="1316286151" x="2823.27" y="1637.78" type="dead_end"/>
+    <node id="1330411895" x="578.90" y="1438.88" type="traffic_light" tl="1330411895" tlType="actuated"/>
+    <node id="13437030402" x="1963.81" y="1192.12" type="priority"/>
+    <node id="13921884879" x="882.54" y="1907.58" type="priority"/>
+    <node id="14166095328" x="1893.69" y="1956.80" type="priority"/>
+    <node id="14166095333" x="1877.77" y="2100.54" type="priority"/>
+    <node id="14166095335" x="1961.73" y="1866.01" type="priority"/>
+    <node id="14166095341" x="1905.37" y="1946.69" type="priority"/>
+    <node id="14173086494" x="1553.73" y="1306.60" type="priority"/>
+    <node id="1557566084#0-AddedOnRampNode" x="1844.07" y="2194.69" type="priority"/>
+    <node id="1696458403" x="1971.34" y="2364.14" type="priority"/>
+    <node id="1696458412" x="1972.65" y="2401.69" type="priority"/>
+    <node id="1696458418" x="2007.56" y="2416.11" type="priority"/>
+    <node id="1696469480" x="2015.24" y="2564.21" type="priority"/>
+    <node id="1696469483" x="1993.57" y="2227.19" type="priority"/>
+    <node id="1696469485" x="2000.04" y="2346.92" type="priority"/>
+    <node id="1719146404" x="1198.99" y="1983.49" type="priority"/>
+    <node id="1729032511" x="1237.34" y="2060.01" type="priority"/>
+    <node id="2036700413" x="1086.02" y="1189.53" type="priority"/>
+    <node id="2036700686" x="1414.52" y="1142.97" type="priority"/>
+    <node id="2236844135" x="1748.06" y="1213.47" type="dead_end"/>
+    <node id="2236844137" x="1752.60" y="1230.71" type="dead_end"/>
+    <node id="2236844141" x="1543.34" y="1258.25" type="priority"/>
+    <node id="2236844162" x="1145.04" y="1392.00" type="priority"/>
+    <node id="2236844167" x="1148.06" y="1407.73" type="priority"/>
+    <node id="2236844188" x="16.24" y="1453.58" type="dead_end"/>
+    <node id="2244957373" x="578.78" y="1428.52" type="priority"/>
+    <node id="2244957374" x="0.00" y="1440.62" type="dead_end"/>
+    <node id="2269713382" x="2122.35" y="2220.92" type="priority"/>
+    <node id="2269713392" x="1915.26" y="2231.42" type="priority"/>
+    <node id="2269713394" x="1854.79" y="2234.03" type="priority"/>
+    <node id="2269713409" x="1917.42" y="2280.94" type="right_before_left"/>
+    <node id="2269713472" x="1849.14" y="2335.12" type="priority"/>
+    <node id="245646418" x="1382.56" y="1761.64" type="priority"/>
+    <node id="245646505" x="1533.42" y="1917.39" type="priority"/>
+    <node id="248426822" x="1845.08" y="1202.02" type="priority"/>
+    <node id="248427603" x="1221.67" y="2037.09" type="priority"/>
+    <node id="248427604" x="1172.82" y="2017.88" type="priority"/>
+    <node id="248427605" x="930.29" y="2264.32" type="priority"/>
+    <node id="248427852" x="1303.55" y="2301.52" type="priority"/>
+    <node id="2618538530" x="1071.00" y="1419.26" type="priority"/>
+    <node id="2994442936" x="1994.59" y="1348.75" type="priority"/>
+    <node id="2994442938" x="1947.35" y="1362.42" type="priority"/>
+    <node id="2994442939" x="1310.94" y="1380.12" type="priority"/>
+    <node id="2994442940" x="1351.16" y="1383.20" type="priority"/>
+    <node id="2994442942" x="1172.71" y="1423.90" type="priority"/>
+    <node id="2994442943" x="1263.36" y="1424.53" type="right_before_left"/>
+    <node id="2994442954" x="1597.84" y="1470.91" type="priority"/>
+    <node id="2994442956" x="1315.32" y="1478.20" type="right_before_left"/>
+    <node id="2994442962" x="1106.42" y="1492.65" type="right_before_left"/>
+    <node id="2994442963" x="1574.43" y="1488.61" type="priority"/>
+    <node id="2994442969" x="1593.86" y="1496.91" type="priority"/>
+    <node id="2994442972" x="997.42" y="1519.36" type="priority"/>
+    <node id="2994442973" x="1995.91" y="1518.57" type="priority"/>
+    <node id="2994442982" x="1818.61" y="1587.37" type="priority"/>
+    <node id="2994442988" x="1779.76" y="1616.16" type="priority"/>
+    <node id="2994442993" x="1184.27" y="1649.78" type="right_before_left"/>
+    <node id="2994443008" x="1523.22" y="1931.52" type="priority"/>
+    <node id="2994443011" x="1263.21" y="2006.87" type="priority"/>
+    <node id="2994443020" x="1289.88" y="2093.93" type="priority"/>
+    <node id="3000024161" x="1173.21" y="1181.80" type="priority"/>
+    <node id="3000024162" x="1057.61" y="1192.30" type="priority"/>
+    <node id="3000024185" x="1174.97" y="1346.24" type="priority"/>
+    <node id="3000024187" x="1117.85" y="1359.82" type="priority"/>
+    <node id="3000024189" x="1124.92" y="1393.90" type="priority"/>
+    <node id="3000024190" x="1065.58" y="1399.04" type="priority"/>
+    <node id="3743873387" x="1926.80" y="1279.90" type="priority"/>
+    <node id="3880214923" x="1537.30" y="1296.83" type="priority"/>
+    <node id="3880214932" x="1579.66" y="1470.47" type="priority"/>
+    <node id="4701300089" x="1633.82" y="2312.69" type="priority"/>
+    <node id="6241089402" x="2317.42" y="1719.74" type="dead_end"/>
+    <node id="6262924170" x="2055.90" y="2211.00" type="priority"/>
+    <node id="6265096653" x="880.75" y="1226.45" type="priority"/>
+    <node id="674703942" x="1611.84" y="911.94" type="priority"/>
+    <node id="7746367005" x="1708.34" y="2940.32" type="dead_end"/>
+    <node id="7746367007" x="1717.33" y="2943.36" type="dead_end"/>
+    <node id="7991720856" x="1112.83" y="1520.98" type="priority"/>
+    <node id="7991914204" x="1311.42" y="2473.16" type="priority"/>
+    <node id="7991914208" x="1752.47" y="1757.83" type="priority"/>
+    <node id="7991914209" x="1726.10" y="1756.05" type="right_before_left"/>
+    <node id="7991914215" x="1718.20" y="1665.78" type="priority"/>
+    <node id="7991914216" x="1667.84" y="1991.22" type="priority"/>
+    <node id="7998529778" x="2175.42" y="1736.23" type="priority"/>
+    <node id="7998921756" x="1118.20" y="2421.47" type="priority"/>
+    <node id="7998921765" x="960.31" y="2136.70" type="priority"/>
+    <node id="7998921766" x="1007.79" y="2185.57" type="priority"/>
+    <node id="7998921767" x="890.11" y="1907.78" type="priority"/>
+    <node id="7998921773" x="983.83" y="1770.46" type="priority"/>
+    <node id="829970628-AddedOffRampNode" x="1995.43" y="1771.86" type="priority"/>
+    <node id="cluster_10230122703_2994442975" x="948.00" y="1555.38" type="priority"/>
+    <node id="cluster_10230122707_2994442941" x="1093.31" y="1420.85" type="priority"/>
+    <node id="cluster_10230192331_14166095321" x="1599.91" y="1824.23" type="priority"/>
+    <node id="cluster_10230192364_10230192365" x="1365.12" y="1519.89" type="right_before_left"/>
+    <node id="cluster_10230198314_1225150451" x="1612.01" y="1578.65" type="priority"/>
+    <node id="cluster_10982315660_1225155677" x="922.18" y="1532.08" type="priority"/>
+    <node id="cluster_11760955753_11760955754" x="949.73" y="1738.34" type="priority"/>
+    <node id="cluster_2236844165_2244957371_245646263" x="1023.98" y="1414.31" type="traffic_light" tl="cluster_2236844165_2244957371_245646263" tlType="actuated"/>
+    <node id="cluster_2269713385_7998790379" x="2056.11" y="2221.01" type="priority"/>
+    <node id="cluster_2269713557_2269713558_2269713573_2269713574" x="1783.06" y="2393.62" type="priority"/>
+    <node id="cluster_245646585_4664891696" x="1386.40" y="2159.02" type="priority"/>
+    <node id="cluster_4701300093_7998921764" x="1308.62" y="2432.58" type="priority"/>
+</nodes>

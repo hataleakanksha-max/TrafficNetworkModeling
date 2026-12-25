@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<configuration>
+
+    <input>
+        <net-file value="../../network/hadapsar_final.net.xml"/>
+        <route-files value="car_test_routes.rou.xml"/>
+    </input>
+
+    <output>
+        <tripinfo-output value="test_tripinfo.xml"/>
+    </output>
+
+    <time>
+        <begin value="0"/>
+        <end value="500"/>
+    </time>
+
+    <processing>
+        <time-to-teleport value="300"/>
+    </processing>
+
+</configuration>

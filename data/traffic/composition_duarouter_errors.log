@@ -1,0 +1,5 @@
+Warning: Found root element 'trips' in file 'data\traffic\composition_trips.xml' (expected 'routes').
+Warning: Route file should be sorted by departure time, ignoring 'ca_0'!
+Warning: Route file should be sorted by departure time, ignoring 'cc_0'!
+Warning: Route file should be sorted by departure time, ignoring 'cb_0'!
+Warning: Route file should be sorted by departure time, ignoring 'ct_0'!

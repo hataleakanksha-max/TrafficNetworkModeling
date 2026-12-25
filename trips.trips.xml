@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2026-09-12 13:14:39.811861 by Eclipse SUMO randomTrips.py v1_27_1+0000-7717f2379d9
+<configuration>
+    <net-file value="network\hadapsar_final.net.xml"/>
+    <route-file value="data\traffic\car_test_routes.rou.xml"/>
+    <vehicle-class value="passenger"/>
+    <end value="400.0"/>
+    <period value="20.0"/>
+</configuration>
+-->
+
+<routes xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/routes_file.xsd">
+    <vType id="passenger" vClass="passenger"/>
+    <trip id="0" depart="0.00" from="158252721#9" to="-106496500#1" type="passenger"/>
+    <trip id="1" depart="20.00" from="-23027952#11" to="-23027940#5" type="passenger"/>
+    <trip id="2" depart="40.00" from="23027929#4" to="214062136#1" type="passenger"/>
+    <trip id="3" depart="60.00" from="295695860#6" to="-158252721#0" type="passenger"/>
+    <trip id="4" depart="80.00" from="-53349701#1" to="-106496501#0" type="passenger"/>
+    <trip id="5" depart="100.00" from="-106496500#0" to="-217659245#0" type="passenger"/>
+    <trip id="6" depart="120.00" from="159814254#2" to="1557566083#5" type="passenger"/>
+    <trip id="7" depart="140.00" from="23027952#13" to="-106496495#1" type="passenger"/>
+    <trip id="8" depart="160.00" from="23027952#13" to="217659218" type="passenger"/>
+    <trip id="9" depart="180.00" from="-295695860#13" to="-159814254#1" type="passenger"/>
+    <trip id="10" depart="200.00" from="53349701#1" to="-295695860#4" type="passenger"/>
+    <trip id="11" depart="220.00" from="-1557566083#5" to="-158252721#10" type="passenger"/>
+    <trip id="12" depart="240.00" from="295695860#1" to="158252721#13" type="passenger"/>
+    <trip id="13" depart="260.00" from="23027952#13" to="23027929#3" type="passenger"/>
+    <trip id="14" depart="280.00" from="1557566083#3" to="53349701#4" type="passenger"/>
+    <trip id="15" depart="300.00" from="-295695860#9" to="1557566083#8" type="passenger"/>
+    <trip id="16" depart="320.00" from="23027952#8" to="158252721#2" type="passenger"/>
+    <trip id="17" depart="340.00" from="295695860#12" to="1558098667" type="passenger"/>
+    <trip id="18" depart="360.00" from="-23027940#1" to="-256164023#0" type="passenger"/>
+    <trip id="19" depart="380.00" from="-1557566083#2" to="-23027940#7" type="passenger"/>
+</routes>

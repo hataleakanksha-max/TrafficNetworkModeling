@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Indian Traffic Simulation Platform</title>
+
+    <link rel="stylesheet" href="/static/style.css">
+
+    <link
+        rel="stylesheet"
+        href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    />
+</head>
+
+<body>
+
+    <header class="topbar">
+        <div>
+            <h1>Indian Traffic Simulation Platform</h1>
+            <p>High-Fidelity Road Network Modeling & What-If Analysis</p>
+        </div>
+
+        <div class="status">
+            <span class="status-dot"></span>
+            Backend Online
+        </div>
+    </header>
+
+
+    <main class="container">
+
+        <!-- Project information -->
+
+        <section class="hero">
+            <div>
+                <span class="tag">SUMO • Python • FastAPI</span>
+
+                <h2>Traffic Scenario Analysis</h2>
+
+                <p>
+                    Simulate and compare traffic scenarios using a digital road network.
+                    
+                </p>
+            </div>
+
+            <div class="study-area">
+                <span>Study Area</span>
+                <strong>Hadapsar, Pune</strong>
+                <small id="scenario-indicator">Normal simulation demand</small>
+            </div>
+        </section>
+
+
+        <!-- Road Network Map -->
+
+        <section class="section">
+
+            <div class="section-heading">
+                <div>
+                    <h2>Hadapsar Road Network</h2>
+                    <p>Digital road network used for traffic simulation.</p>
+                </div>
+            </div>
+
+            <div id="road-map"></div>
+
+        </section>
+
+        <!-- Scenario selection -->
+
+        <section class="section">
+
+            <div class="section-heading">
+                <div>
+                    <h2>Simulation Scenarios</h2>
+                    <p>Select a scenario to run in SUMO.</p>
+                </div>
+            </div>
+
+            <div id="scenario-container" class="scenario-grid">
+
+                <div class="loading">
+                    Loading scenarios...
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Selected scenario -->
+
+        <section id="simulation-section" class="simulation-panel hidden">
+
+            <div>
+                <span class="small-label">SELECTED SCENARIO</span>
+
+                <h2 id="selected-scenario">
+                    No scenario selected
+                </h2>
+
+                <p id="selected-description">
+                    Select a scenario above to begin.
+                </p>
+            </div>
+
+            <button id="run-button" onclick="runSimulation()" disabled>
+                Run Simulation
+            </button>
+
+        </section>
+
+
+        <!-- Results -->
+
+        <section id="results-section" class="section hidden">
+
+            <div class="section-heading">
+                <div>
+                    <h2>Simulation Results</h2>
+                    <p id="result-message">
+                        Results from SUMO simulation
+                    </p>
+                </div>
+            </div>
+
+
+            <div class="metrics-grid">
+
+                <div class="metric-card">
+                    <span>Completed Trips</span>
+                    <strong id="completed-trips">—</strong>
+                    <small>vehicles</small>
+                </div>
+
+                <div class="metric-card">
+                    <span>Average Travel Time</span>
+                    <strong id="travel-time">—</strong>
+                    <small>seconds</small>
+                </div>
+
+                <div class="metric-card">
+                    <span>Average Waiting Time</span>
+                    <strong id="waiting-time">—</strong>
+                    <small>seconds</small>
+                </div>
+
+                <div class="metric-card">
+                    <span>Average Time Loss</span>
+                    <strong id="time-loss">—</strong>
+                    <small>seconds</small>
+                </div>
+
+                <div class="metric-card">
+                    <span>Average Route Length</span>
+                    <strong id="route-length">—</strong>
+                    <small>meters</small>
+                </div>
+
+            </div>
+
+            <div id="impact-summary" class="impact-summary">
+                <strong>Scenario Impact</strong>
+                <p id="impact-message">
+                    Select and run a scenario to view its impact.
+                </p>
+            </div>
+
+        </section>
+
+
+        <!-- Comparison -->
+
+        <section id="comparison-section" class="section hidden">
+
+            <div class="section-heading">
+                <div>
+                    <h2>Baseline Comparison</h2>
+                    <p>Change compared with the baseline scenario.</p>
+                </div>
+            </div>
+
+            <div id="comparison-container">
+            </div>
+
+        </section>
+
+        <section id="charts-section" class="section hidden">
+
+            <div class="section-heading">
+                <div>
+                    <h2>Scenario Performance</h2>
+                    <p>Comparison of traffic simulation metrics across scenarios.</p>
+                </div>
+            </div>
+
+            <div class="chart-container">
+                <canvas id="scenario-chart"></canvas>
+            </div>
+
+            <div class="section-heading chart-subheading">
+                <div>
+                    <h3>Normal-Range Scenario Comparison</h3>
+                    <p>Excludes the Increased Demand stress-test scenario for clearer comparison.</p>
+                </div>
+            </div>
+
+            <div class="chart-container">
+                <canvas id="normal-scenario-chart"></canvas>
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <footer>
+        <p>
+            Accelerating High-Fidelity Road Network Modeling for Indian Traffic Simulations
+        </p>
+    </footer>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="/static/app.js?v=2"></script>
+</body>
+</html>

@@ -1,0 +1,10 @@
+Error: No connection between edge '158252721#1' and edge '384667639' found.
+Error: Mandatory edge '384667639' not reachable by vehicle 't_2'.
+Error: The vehicle 't_2' has no valid route.
+Error: No connection between edge '829970628-AddedOffRampEdge' and edge '214062167' found.
+Error: Mandatory edge '214062167' not reachable by vehicle 'c_4'.
+Error: The vehicle 'c_4' has no valid route.
+Error: No connection between edge '1313221128' and edge '1558098667' found.
+Error: Mandatory edge '1558098667' not reachable by vehicle 'a_11'.
+Error: The vehicle 'a_11' has no valid route.
+Quitting (on error).

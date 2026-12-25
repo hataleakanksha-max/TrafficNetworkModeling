@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2026-09-12T14:03:40.597685+05:30 by Eclipse SUMO duarouter 1.27.1
+<duarouterConfiguration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/duarouterConfiguration.xsd">
+
+    <input>
+        <net-file value="network\hadapsar_closure.net.xml"/>
+        <additional-files value="data\traffic\vehicle_types.rou.xml"/>
+        <route-files value="data\traffic\mixed_trips.xml"/>
+    </input>
+
+    <output>
+        <output-file value="data\traffic\closure_routes.rou.xml"/>
+    </output>
+
+    <report>
+        <error-log value="data\traffic\closure_duarouter_errors.log"/>
+    </report>
+
+</duarouterConfiguration>
+-->
+
+<routes xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/routes_file.xsd">
+</routes>

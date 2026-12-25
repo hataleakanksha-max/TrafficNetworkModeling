@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2026-09-18 15:46:17.441396 by Eclipse SUMO randomTrips.py v1_27_1+0000-7717f2379d9
+<configuration>
+    <net-file value="network/hadapsar_final.net.xml"/>
+    <additional-files value="data\traffic\vehicle_types.rou.xml"/>
+    <output-trip-file value="data\traffic\composition_bus_trips.xml"/>
+    <prefix value="cb_"/>
+    <trip-attributes value="type=&quot;bus&quot;"/>
+    <edge-permission value="bus"/>
+    <seed value="245"/>
+    <end value="1800.0"/>
+    <period value="47.4"/>
+</configuration>
+-->
+
+<routes xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/routes_file.xsd">
+    <trip id="cb_0" depart="0.00" from="-158252721#11" to="106496501#0" type="bus"/>
+    <trip id="cb_1" depart="47.40" from="858002775" to="23027929#3" type="bus"/>
+    <trip id="cb_2" depart="94.80" from="23027952#7" to="668790058#2" type="bus"/>
+    <trip id="cb_3" depart="142.20" from="23027952#7" to="106496673#0" type="bus"/>
+    <trip id="cb_4" depart="189.60" from="159814254#1" to="-295695860#10" type="bus"/>
+    <trip id="cb_5" depart="237.00" from="-296212940#0" to="1557566084#0-AddedOnRampEdge" type="bus"/>
+    <trip id="cb_6" depart="284.40" from="214062167" to="158252721#4" type="bus"/>
+    <trip id="cb_7" depart="331.80" from="158252721#0" to="295695860#10" type="bus"/>
+    <trip id="cb_8" depart="379.20" from="-158252721#4" to="106496501#2" type="bus"/>
+    <trip id="cb_9" depart="426.60" from="-106496673#2" to="214062136#3" type="bus"/>
+    <trip id="cb_10" depart="474.00" from="106496673#0" to="159814254#3" type="bus"/>
+    <trip id="cb_11" depart="521.40" from="158252721#6" to="23027952#4" type="bus"/>
+    <trip id="cb_12" depart="568.80" from="-158252721#14" to="158252721#9" type="bus"/>
+    <trip id="cb_13" depart="616.20" from="-106496673#2" to="-295695860#9" type="bus"/>
+    <trip id="cb_14" depart="663.60" from="-295695860#12" to="-1557566083#3" type="bus"/>
+    <trip id="cb_15" depart="711.00" from="-295695860#9" to="384667640#1" type="bus"/>
+    <trip id="cb_16" depart="758.40" from="829970628" to="53349701#3" type="bus"/>
+    <trip id="cb_17" depart="805.80" from="-295695860#4" to="23027940#7" type="bus"/>
+    <trip id="cb_18" depart="853.20" from="-23027940#2" to="1557566084#0-AddedOnRampEdge" type="bus"/>
+    <trip id="cb_19" depart="900.60" from="-106496495#4" to="106496673#0" type="bus"/>
+    <trip id="cb_20" depart="948.00" from="-1557566083#8" to="1557566083#1" type="bus"/>
+    <trip id="cb_21" depart="995.40" from="158252721#10" to="-296212942#1" type="bus"/>
+    <trip id="cb_22" depart="1042.80" from="-23027940#8" to="-668790058#1" type="bus"/>
+    <trip id="cb_23" depart="1090.20" from="-106496673#2" to="158252721#1" type="bus"/>
+    <trip id="cb_24" depart="1137.60" from="-1118553504" to="-23027952#13" type="bus"/>
+    <trip id="cb_25" depart="1185.00" from="23027940#7" to="23027940#6" type="bus"/>
+    <trip id="cb_26" depart="1232.40" from="-106496495#3" to="-1557566083#6" type="bus"/>
+    <trip id="cb_27" depart="1279.80" from="476628824" to="-295695860#7" type="bus"/>
+    <trip id="cb_28" depart="1327.20" from="23027952#4" to="23027930#1" type="bus"/>
+    <trip id="cb_29" depart="1374.60" from="23027929#4" to="-157426088" type="bus"/>
+    <trip id="cb_30" depart="1422.00" from="-1557566083#1" to="-158252721#11" type="bus"/>
+    <trip id="cb_31" depart="1469.40" from="158252721#5" to="-296212940#1" type="bus"/>
+    <trip id="cb_32" depart="1516.80" from="-1118551402" to="-158252721#2" type="bus"/>
+    <trip id="cb_33" depart="1564.20" from="-159814254#2" to="217659245#0" type="bus"/>
+    <trip id="cb_34" depart="1611.60" from="-1558098667" to="106496501#1" type="bus"/>
+    <trip id="cb_35" depart="1659.00" from="158252721#2" to="-158252721#4" type="bus"/>
+    <trip id="cb_36" depart="1706.40" from="106496495#1" to="-106496501#1" type="bus"/>
+    <trip id="cb_37" depart="1753.80" from="-23027940#7" to="23027952#3" type="bus"/>
+</routes>

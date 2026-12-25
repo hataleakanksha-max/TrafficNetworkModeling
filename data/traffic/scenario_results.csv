@@ -1,0 +1,6 @@
+Scenario,Completed Trips,Average Travel Time (s),Average Waiting Time (s),Average Time Loss (s),Average Route Length (m),Travel Time Change (%),Waiting Time Change (%),Time Loss Change (%),Route Length Change (%)
+Baseline,750,129.71,3.92,23.43,1348.3,0.0,0.0,0.0,0.0
+Road Closure,741,132.42,5.77,26.11,1343.86,2.09,47.02,11.4,-0.33
+Increased Demand,1243,1817.63,1755.46,1769.26,622.31,1301.27,44636.54,7450.03,-53.84
+Signal Timing,750,132.23,6.34,25.96,1348.3,1.94,61.5,10.78,0.0
+Traffic Composition,750,131.74,3.62,22.23,1373.41,1.57,-7.82,-5.15,1.86

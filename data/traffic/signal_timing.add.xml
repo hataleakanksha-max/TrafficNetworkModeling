@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<additional>
+    <tlLogic id="1330411895" type="static" programID="scenario4" offset="0">
+        <phase duration="30" state="GGgrrrrrGgg"/>
+        <phase duration="6" state="yyyrrrrryyy"/>
+        <phase duration="30" state="rrrGGGGGrrr"/>
+        <phase duration="6" state="rrryyyyyrrr"/>
+    </tlLogic>
+
+    <tlLogic id="cluster_2236844165_2244957371_245646263"
+             type="static" programID="scenario4" offset="0">
+        <phase duration="30" state="GGGGggrrrrGGGGggrrrr"/>
+        <phase duration="6" state="yyyyyyrrrryyyyyyrrrr"/>
+        <phase duration="30" state="rrrrrrGGggrrrrrrGGgg"/>
+        <phase duration="6" state="rrrrrryyyyrrrrrryyyy"/>
+    </tlLogic>
+</additional>

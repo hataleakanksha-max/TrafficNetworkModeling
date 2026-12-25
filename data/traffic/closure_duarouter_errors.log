@@ -1,0 +1,4 @@
+Error: The edge '23027930#0' within the route for trip 'b_4' is not known.
+Error: The edge '23027930#0' within the route for trip 'b_15' is not known.
+Error: The edge '23027930#0' within the route for trip 'c_63' is not known.
+Quitting (on error).

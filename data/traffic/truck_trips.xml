@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2026-09-12 13:27:12.297908 by Eclipse SUMO randomTrips.py v1_27_1+0000-7717f2379d9
+<configuration>
+    <net-file value="network\hadapsar_final.net.xml"/>
+    <additional-files value="data\traffic\vehicle_types.rou.xml"/>
+    <output-trip-file value="data\traffic\truck_trips.xml"/>
+    <prefix value="t_"/>
+    <trip-attributes value="type=&quot;truck&quot;"/>
+    <edge-permission value="truck"/>
+    <seed value="46"/>
+    <end value="1800.0"/>
+    <period value="12.0"/>
+</configuration>
+-->
+
+<routes xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/routes_file.xsd">
+    <trip id="t_0" depart="0.00" from="295695860#5" to="-476628824" type="truck"/>
+    <trip id="t_1" depart="12.00" from="158252721#10" to="295695860#12" type="truck"/>
+    <trip id="t_2" depart="24.00" from="158252721#1" to="384667639" type="truck"/>
+    <trip id="t_3" depart="36.00" from="-106496500#1" to="-1557566083#5" type="truck"/>
+    <trip id="t_4" depart="48.00" from="-295695860#0" to="23027952#7" type="truck"/>
+    <trip id="t_5" depart="60.00" from="295695860#0" to="-158252721#5" type="truck"/>
+    <trip id="t_6" depart="72.00" from="296212936" to="1557566083#1" type="truck"/>
+    <trip id="t_7" depart="84.00" from="53349701#4" to="296212942#0" type="truck"/>
+    <trip id="t_8" depart="96.00" from="-1557566083#5" to="53349701#4" type="truck"/>
+    <trip id="t_9" depart="108.00" from="106496500#0" to="-159814254#1" type="truck"/>
+    <trip id="t_10" depart="120.00" from="106496495#2" to="-1557566083#6" type="truck"/>
+    <trip id="t_11" depart="132.00" from="23027940#0" to="1557566083#5" type="truck"/>
+    <trip id="t_12" depart="144.00" from="-1558098667" to="-23027940#5" type="truck"/>
+    <trip id="t_13" depart="156.00" from="1313221128" to="23027940#7" type="truck"/>
+    <trip id="t_14" depart="168.00" from="-23027952#11" to="-158252721#12" type="truck"/>
+    <trip id="t_15" depart="180.00" from="-295695860#3" to="-1557566083#5" type="truck"/>
+    <trip id="t_16" depart="192.00" from="-295695860#12" to="295695860#14" type="truck"/>
+    <trip id="t_17" depart="204.00" from="-159814254#2" to="-295695860#1" type="truck"/>
+    <trip id="t_18" depart="216.00" from="23027940#6" to="-23027940#0" type="truck"/>
+    <trip id="t_19" depart="228.00" from="158252721#15" to="217659244#3" type="truck"/>
+    <trip id="t_20" depart="240.00" from="214062136#1" to="-1557566083#4" type="truck"/>
+    <trip id="t_21" depart="252.00" from="-23027952#13" to="-158252721#15" type="truck"/>
+    <trip id="t_22" depart="264.00" from="158252721#0" to="-190161627#1" type="truck"/>
+    <trip id="t_23" depart="276.00" from="1557566083#5" to="-1557566083#4" type="truck"/>
+    <trip id="t_24" depart="288.00" from="-1557566083#8" to="295695860#11" type="truck"/>
+    <trip id="t_25" depart="300.00" from="-159814254#0" to="-106496495#0" type="truck"/>
+    <trip id="t_26" depart="312.00" from="217659245#0" to="-217659218" type="truck"/>
+    <trip id="t_27" depart="324.00" from="-23027952#7" to="1558098667" type="truck"/>
+    <trip id="t_28" depart="336.00" from="296212947" to="-106496500#0" type="truck"/>
+    <trip id="t_29" depart="348.00" from="159814254#2" to="-106496501#1" type="truck"/>
+    <trip id="t_30" depart="360.00" from="23027940#6" to="-295695877#1" type="truck"/>
+    <trip id="t_31" depart="372.00" from="-1557566083#3" to="-296212942#1" type="truck"/>
+    <trip id="t_32" depart="384.00" from="159814254#2" to="-158252721#5" type="truck"/>
+    <trip id="t_33" depart="396.00" from="-295695870" to="23027940#7" type="truck"/>
+    <trip id="t_34" depart="408.00" from="23027952#5" to="23027929#3" type="truck"/>
+    <trip id="t_35" depart="420.00" from="106496495#3" to="217659244#1" type="truck"/>
+    <trip id="t_36" depart="432.00" from="-158252721#3" to="-296212940#1" type="truck"/>
+    <trip id="t_37" depart="444.00" from="-256164023#0" to="-158252721#4" type="truck"/>
+    <trip id="t_38" depart="456.00" from="-106496501#1" to="-1557566083#1" type="truck"/>
+    <trip id="t_39" depart="468.00" from="-295695860#0" to="159814254#2" type="truck"/>
+    <trip id="t_40" depart="480.00" from="295695877#1" to="-1557566083#2" type="truck"/>
+    <trip id="t_41" depart="492.00" from="-23027940#5" to="-296212942#1" type="truck"/>
+    <trip id="t_42" depart="504.00" from="-23027952#9" to="1557566084#0" type="truck"/>
+    <trip id="t_43" depart="516.00" from="-23027940#4" to="295695860#8" type="truck"/>
+    <trip id="t_44" depart="528.00" from="-295695860#10" to="295695860#7" type="truck"/>
+    <trip id="t_45" depart="540.00" from="296212940#0" to="159814254#3" type="truck"/>
+    <trip id="t_46" depart="552.00" from="-23027952#10" to="-1557566083#2" type="truck"/>
+    <trip id="t_47" depart="564.00" from="106496501#1" to="-1557566083#3" type="truck"/>
+    <trip id="t_48" depart="576.00" from="23027940#3" to="-256164023#2" type="truck"/>
+    <trip id="t_49" depart="588.00" from="-53349701#4" to="668790058#1" type="truck"/>
+    <trip id="t_50" depart="600.00" from="296212936" to="295695860#1" type="truck"/>
+    <trip id="t_51" depart="612.00" from="-1557566083#1" to="159814254#1" type="truck"/>
+    <trip id="t_52" depart="624.00" from="158252721#14" to="217659245#0" type="truck"/>
+    <trip id="t_53" depart="636.00" from="-106496495#3" to="295695877#0" type="truck"/>
+    <trip id="t_54" depart="648.00" from="-158252721#8" to="-106496495#0" type="truck"/>
+    <trip id="t_55" depart="660.00" from="190161627#0" to="23027929#5" type="truck"/>
+    <trip id="t_56" depart="672.00" from="-23027940#1" to="1557566083#5" type="truck"/>
+    <trip id="t_57" depart="684.00" from="158252721#14" to="23027929#5" type="truck"/>
+    <trip id="t_58" depart="696.00" from="-106496495#3" to="159814254#2" type="truck"/>
+    <trip id="t_59" depart="708.00" from="-158252721#4" to="1118558088" type="truck"/>
+    <trip id="t_60" depart="720.00" from="-23027940#7" to="158252721#4" type="truck"/>
+    <trip id="t_61" depart="732.00" from="-23027952#3" to="-158252721#15" type="truck"/>
+    <trip id="t_62" depart="744.00" from="-295695860#10" to="-256164023#2" type="truck"/>
+    <trip id="t_63" depart="756.00" from="158252721#11" to="295695860#13" type="truck"/>
+    <trip id="t_64" depart="768.00" from="159814254#0" to="668790058#1" type="truck"/>
+    <trip id="t_65" depart="780.00" from="106496501#1" to="106496501#2" type="truck"/>
+    <trip id="t_66" depart="792.00" from="-23027952#10" to="-23027952#0" type="truck"/>
+    <trip id="t_67" depart="804.00" from="295695877#0" to="106496673#0" type="truck"/>
+    <trip id="t_68" depart="816.00" from="159814254#3" to="296212940#1" type="truck"/>
+    <trip id="t_69" depart="828.00" from="1557566083#2" to="-214062167" type="truck"/>
+    <trip id="t_70" depart="840.00" from="296212942#1" to="-858002775" type="truck"/>
+    <trip id="t_71" depart="852.00" from="-158252721#11" to="214062136#3" type="truck"/>
+    <trip id="t_72" depart="864.00" from="23027952#0" to="-106496673#2" type="truck"/>
+    <trip id="t_73" depart="876.00" from="23027952#3" to="256164023#0" type="truck"/>
+    <trip id="t_74" depart="888.00" from="-1118558088" to="158252721#2" type="truck"/>
+    <trip id="t_75" depart="900.00" from="-158252721#12" to="1558098667" type="truck"/>
+    <trip id="t_76" depart="912.00" from="-23027952#12" to="1118551402" type="truck"/>
+    <trip id="t_77" depart="924.00" from="158252721#4" to="23027940#8" type="truck"/>
+    <trip id="t_78" depart="936.00" from="106496495#1" to="-158252721#9" type="truck"/>
+    <trip id="t_79" depart="948.00" from="-295695860#11" to="-668790058#1" type="truck"/>
+    <trip id="t_80" depart="960.00" from="-295695860#13" to="-23027940#0" type="truck"/>
+    <trip id="t_81" depart="972.00" from="-106496495#0" to="-23027952#1" type="truck"/>
+    <trip id="t_82" depart="984.00" from="23027940#6" to="217659245#1" type="truck"/>
+    <trip id="t_83" depart="996.00" from="106496495#4" to="-1557566082" type="truck"/>
+    <trip id="t_84" depart="1008.00" from="-295695860#12" to="295695877#1" type="truck"/>
+    <trip id="t_85" depart="1020.00" from="-158252721#14" to="-158252721#1" type="truck"/>
+    <trip id="t_86" depart="1032.00" from="295695877#1" to="23027952#8" type="truck"/>
+    <trip id="t_87" depart="1044.00" from="-158252721#4" to="295695860#2" type="truck"/>
+    <trip id="t_88" depart="1056.00" from="23027940#6" to="-158252721#2" type="truck"/>
+    <trip id="t_89" depart="1068.00" from="-23027940#3" to="106496501#1" type="truck"/>
+    <trip id="t_90" depart="1080.00" from="-159814254#3" to="256164023#0" type="truck"/>
+    <trip id="t_91" depart="1092.00" from="-295695877#1" to="158252721#9" type="truck"/>
+    <trip id="t_92" depart="1104.00" from="-295695877#2" to="53349701#3" type="truck"/>
+    <trip id="t_93" depart="1116.00" from="-295695860#1" to="295695860#12" type="truck"/>
+    <trip id="t_94" depart="1128.00" from="295695860#2" to="158252721#6" type="truck"/>
+    <trip id="t_95" depart="1140.00" from="-1557566082" to="296212942#0" type="truck"/>
+    <trip id="t_96" depart="1152.00" from="-158252721#8" to="-157426088" type="truck"/>
+    <trip id="t_97" depart="1164.00" from="295695860#11" to="-217659218" type="truck"/>
+    <trip id="t_98" depart="1176.00" from="-106496500#1" to="295695860#13" type="truck"/>
+    <trip id="t_99" depart="1188.00" from="296212940#0" to="-295695860#7" type="truck"/>
+    <trip id="t_100" depart="1200.00" from="-295695860#4" to="23027929#3" type="truck"/>
+    <trip id="t_101" depart="1212.00" from="-1118553504" to="-158252721#4" type="truck"/>
+    <trip id="t_102" depart="1224.00" from="-23027952#10" to="-106496495#4" type="truck"/>
+    <trip id="t_103" depart="1236.00" from="23027929#0" to="-296212940#1" type="truck"/>
+    <trip id="t_104" depart="1248.00" from="1557566083#3" to="-23027952#11" type="truck"/>
+    <trip id="t_105" depart="1260.00" from="-295695860#9" to="217659242" type="truck"/>
+    <trip id="t_106" depart="1272.00" from="295695860#3" to="23027952#8" type="truck"/>
+    <trip id="t_107" depart="1284.00" from="-23027952#7" to="158252721#3" type="truck"/>
+    <trip id="t_108" depart="1296.00" from="-23027952#3" to="295695860#7" type="truck"/>
+    <trip id="t_109" depart="1308.00" from="-295695877#1" to="-106496673#0" type="truck"/>
+    <trip id="t_110" depart="1320.00" from="23027940#6" to="-159814254#0" type="truck"/>
+    <trip id="t_111" depart="1332.00" from="295695860#10" to="23027952#8" type="truck"/>
+    <trip id="t_112" depart="1344.00" from="295695860#2" to="-1557566083#2" type="truck"/>
+    <trip id="t_113" depart="1356.00" from="-23027952#9" to="-1557566082" type="truck"/>
+    <trip id="t_114" depart="1368.00" from="-106496501#0" to="-858002775" type="truck"/>
+    <trip id="t_115" depart="1380.00" from="158252721#11" to="-106496501#1" type="truck"/>
+    <trip id="t_116" depart="1392.00" from="-158252721#14" to="158252721#5" type="truck"/>
+    <trip id="t_117" depart="1404.00" from="-53349701#3" to="-295695877#0" type="truck"/>
+    <trip id="t_118" depart="1416.00" from="476628824" to="1558098667" type="truck"/>
+    <trip id="t_119" depart="1428.00" from="-295695860#7" to="1557566083#5" type="truck"/>
+    <trip id="t_120" depart="1440.00" from="296212942#1" to="-159814254#3" type="truck"/>
+    <trip id="t_121" depart="1452.00" from="214062151" to="384667640#1" type="truck"/>
+    <trip id="t_122" depart="1464.00" from="214062136#0" to="-158252721#12" type="truck"/>
+    <trip id="t_123" depart="1476.00" from="23027952#10" to="1557566081" type="truck"/>
+    <trip id="t_124" depart="1488.00" from="-159814254#3" to="217659244#1" type="truck"/>
+    <trip id="t_125" depart="1500.00" from="295695860#3" to="23027929#3" type="truck"/>
+    <trip id="t_126" depart="1512.00" from="476628824" to="-159814254#0" type="truck"/>
+    <trip id="t_127" depart="1524.00" from="858002775" to="295695860#12" type="truck"/>
+    <trip id="t_128" depart="1536.00" from="-295695860#3" to="1557566083#4" type="truck"/>
+    <trip id="t_129" depart="1548.00" from="256164023#0" to="23027940#0" type="truck"/>
+    <trip id="t_130" depart="1560.00" from="1557566079" to="-217659244#2" type="truck"/>
+    <trip id="t_131" depart="1572.00" from="1313221127" to="296212940#0" type="truck"/>
+    <trip id="t_132" depart="1584.00" from="295695860#2" to="-23027952#1" type="truck"/>
+    <trip id="t_133" depart="1596.00" from="-106496673#2" to="-668790058#3" type="truck"/>
+    <trip id="t_134" depart="1608.00" from="158252721#15" to="296212940#1" type="truck"/>
+    <trip id="t_135" depart="1620.00" from="295695877#1" to="1557566084#0-AddedOnRampEdge" type="truck"/>
+    <trip id="t_136" depart="1632.00" from="-23027952#12" to="23027952#1" type="truck"/>
+    <trip id="t_137" depart="1644.00" from="-296212947" to="1558098665" type="truck"/>
+    <trip id="t_138" depart="1656.00" from="23027940#6" to="295695877#0" type="truck"/>
+    <trip id="t_139" depart="1668.00" from="53349701#2" to="-1557566083#2" type="truck"/>
+    <trip id="t_140" depart="1680.00" from="159814254#0" to="1118558088" type="truck"/>
+    <trip id="t_141" depart="1692.00" from="829970628-AddedOffRampEdge" to="-190161627#2" type="truck"/>
+    <trip id="t_142" depart="1704.00" from="296212940#0" to="-217659218" type="truck"/>
+    <trip id="t_143" depart="1716.00" from="-295695860#5" to="295695860#10" type="truck"/>
+    <trip id="t_144" depart="1728.00" from="-296212936" to="-217659245#0" type="truck"/>
+    <trip id="t_145" depart="1740.00" from="-23027952#4" to="106496495#3" type="truck"/>
+    <trip id="t_146" depart="1752.00" from="-1558098667" to="53349701#2" type="truck"/>
+    <trip id="t_147" depart="1764.00" from="106496673#0" to="-295695860#4" type="truck"/>
+    <trip id="t_148" depart="1776.00" from="-23027952#12" to="668790058#3" type="truck"/>
+    <trip id="t_149" depart="1788.00" from="190161627#2" to="-295695860#3" type="truck"/>
+</routes>

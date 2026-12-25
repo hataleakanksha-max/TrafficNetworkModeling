@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<routes>
+
+    <vType
+        id="car"
+        vClass="passenger"
+        accel="2.6"
+        decel="4.5"
+        sigma="0.5"
+        length="5"
+        maxSpeed="13.89"
+    />
+
+    <route id="route0" edges="e0 e1"/>
+
+    <vehicle
+        id="car0"
+        type="car"
+        route="route0"
+        depart="0"
+    />
+
+</routes>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<additional>
+
+    <rerouter id="road_closure"
+              edges="23027930#0"
+              vTypes="motorcycle auto car bus truck">
+
+        <interval begin="600" end="1800">
+
+            <closingReroute id="23027930#0"
+                            allow=""/>
+
+        </interval>
+
+    </rerouter>
+
+</additional>

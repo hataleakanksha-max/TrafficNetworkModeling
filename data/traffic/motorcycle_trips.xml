@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2026-09-12 13:26:46.574624 by Eclipse SUMO randomTrips.py v1_27_1+0000-7717f2379d9
+<configuration>
+    <net-file value="network\hadapsar_final.net.xml"/>
+    <additional-files value="data\traffic\vehicle_types.rou.xml"/>
+    <output-trip-file value="data\traffic\motorcycle_trips.xml"/>
+    <prefix value="m_"/>
+    <trip-attributes value="type=&quot;motorcycle&quot;"/>
+    <edge-permission value="motorcycle"/>
+    <end value="1800.0"/>
+    <period value="12.0"/>
+</configuration>
+-->
+
+<routes xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/routes_file.xsd">
+    <trip id="m_0" depart="0.00" from="158252721#9" to="-106496500#1" type="motorcycle"/>
+    <trip id="m_1" depart="12.00" from="-23027952#10" to="-23027940#5" type="motorcycle"/>
+    <trip id="m_2" depart="24.00" from="23027929#3" to="214062136#1" type="motorcycle"/>
+    <trip id="m_3" depart="36.00" from="295695860#6" to="-158252721#0" type="motorcycle"/>
+    <trip id="m_4" depart="48.00" from="-296212947" to="-106496501#0" type="motorcycle"/>
+    <trip id="m_5" depart="60.00" from="-106496500#0" to="-217659245#0" type="motorcycle"/>
+    <trip id="m_6" depart="72.00" from="159814254#1" to="1557566083#6" type="motorcycle"/>
+    <trip id="m_7" depart="84.00" from="23027952#13" to="-106496495#1" type="motorcycle"/>
+    <trip id="m_8" depart="96.00" from="23027952#12" to="217659218" type="motorcycle"/>
+    <trip id="m_9" depart="108.00" from="-295695860#12" to="-159814254#1" type="motorcycle"/>
+    <trip id="m_10" depart="120.00" from="53349701#1" to="-295695860#4" type="motorcycle"/>
+    <trip id="m_11" depart="132.00" from="-1557566083#5" to="-158252721#10" type="motorcycle"/>
+    <trip id="m_12" depart="144.00" from="295695860#0" to="158252721#12" type="motorcycle"/>
+    <trip id="m_13" depart="156.00" from="23027952#13" to="23027929#3" type="motorcycle"/>
+    <trip id="m_14" depart="168.00" from="1557566083#3" to="53349701#4" type="motorcycle"/>
+    <trip id="m_15" depart="180.00" from="-295695860#8" to="1557566084#0" type="motorcycle"/>
+    <trip id="m_16" depart="192.00" from="23027952#8" to="158252721#2" type="motorcycle"/>
+    <trip id="m_17" depart="204.00" from="295695860#12" to="1558098667" type="motorcycle"/>
+    <trip id="m_18" depart="216.00" from="-23027940#0" to="-256164023#0" type="motorcycle"/>
+    <trip id="m_19" depart="228.00" from="-1557566083#2" to="-23027940#7" type="motorcycle"/>
+    <trip id="m_20" depart="240.00" from="-1557566083#8" to="-23027952#7" type="motorcycle"/>
+    <trip id="m_21" depart="252.00" from="158252721#8" to="-295695877#1" type="motorcycle"/>
+    <trip id="m_22" depart="264.00" from="-295695860#6" to="-23027940#1" type="motorcycle"/>
+    <trip id="m_23" depart="276.00" from="-23027946" to="296212942#0" type="motorcycle"/>
+    <trip id="m_24" depart="288.00" from="159814254#1" to="158252721#14" type="motorcycle"/>
+    <trip id="m_25" depart="300.00" from="-158252721#8" to="23027929#3" type="motorcycle"/>
+    <trip id="m_26" depart="312.00" from="-158252721#5" to="-296212940#1" type="motorcycle"/>
+    <trip id="m_27" depart="324.00" from="829970628-AddedOffRampEdge" to="158252721#8" type="motorcycle"/>
+    <trip id="m_28" depart="336.00" from="256164023#2" to="23027940#6" type="motorcycle"/>
+    <trip id="m_29" depart="348.00" from="-23027940#0" to="-106496501#0" type="motorcycle"/>
+    <trip id="m_30" depart="360.00" from="-256164023#0" to="-23027952#4" type="motorcycle"/>
+    <trip id="m_31" depart="372.00" from="295695860#2" to="-295695860#12" type="motorcycle"/>
+    <trip id="m_32" depart="384.00" from="159814254#3" to="-476628824" type="motorcycle"/>
+    <trip id="m_33" depart="396.00" from="295695877#2" to="106496500#0" type="motorcycle"/>
+    <trip id="m_34" depart="408.00" from="-23027946" to="-23027952#1" type="motorcycle"/>
+    <trip id="m_35" depart="420.00" from="158252721#1" to="295695860#8" type="motorcycle"/>
+    <trip id="m_36" depart="432.00" from="-296212936" to="-23027940#4" type="motorcycle"/>
+    <trip id="m_37" depart="444.00" from="858002775" to="1557566079" type="motorcycle"/>
+    <trip id="m_38" depart="456.00" from="-1557566083#5" to="-1557566082" type="motorcycle"/>
+    <trip id="m_39" depart="468.00" from="-1558098665" to="158252721#4" type="motorcycle"/>
+    <trip id="m_40" depart="480.00" from="23027952#1" to="-668790058#2" type="motorcycle"/>
+    <trip id="m_41" depart="492.00" from="-1118553506" to="-296212940#1" type="motorcycle"/>
+    <trip id="m_42" depart="504.00" from="858002775" to="1557566083#2" type="motorcycle"/>
+    <trip id="m_43" depart="516.00" from="53349701#4" to="295695860#12" type="motorcycle"/>
+    <trip id="m_44" depart="528.00" from="-106496495#2" to="217659245#1" type="motorcycle"/>
+    <trip id="m_45" depart="540.00" from="-23027946" to="158252721#8" type="motorcycle"/>
+    <trip id="m_46" depart="552.00" from="-1558098667" to="106496495#0" type="motorcycle"/>
+    <trip id="m_47" depart="564.00" from="295695860#2" to="-23027952#3" type="motorcycle"/>
+    <trip id="m_48" depart="576.00" from="106496673#2" to="-214062167" type="motorcycle"/>
+    <trip id="m_49" depart="588.00" from="295695877#1" to="295695860#14" type="motorcycle"/>
+    <trip id="m_50" depart="600.00" from="-23027952#5" to="158252721#8" type="motorcycle"/>
+    <trip id="m_51" depart="612.00" from="158252721#14" to="-159814254#1" type="motorcycle"/>
+    <trip id="m_52" depart="624.00" from="23027940#3" to="1557566083#5" type="motorcycle"/>
+    <trip id="m_53" depart="636.00" from="23027940#7" to="1557566083#2" type="motorcycle"/>
+    <trip id="m_54" depart="648.00" from="-106496495#0" to="-295695860#14" type="motorcycle"/>
+    <trip id="m_55" depart="660.00" from="-106496495#4" to="296212940#0" type="motorcycle"/>
+    <trip id="m_56" depart="672.00" from="295695860#3" to="23027952#9" type="motorcycle"/>
+    <trip id="m_57" depart="684.00" from="-23027952#8" to="-1557566083#3" type="motorcycle"/>
+    <trip id="m_58" depart="696.00" from="295695860#3" to="384667639" type="motorcycle"/>
+    <trip id="m_59" depart="708.00" from="-1557566083#3" to="1118551402" type="motorcycle"/>
+    <trip id="m_60" depart="720.00" from="-1118558088" to="23027940#2" type="motorcycle"/>
+    <trip id="m_61" depart="732.00" from="23027940#4" to="-158252721#4" type="motorcycle"/>
+    <trip id="m_62" depart="744.00" from="106496495#4" to="1557566083#8" type="motorcycle"/>
+    <trip id="m_63" depart="756.00" from="-23027946" to="295695860#2" type="motorcycle"/>
+    <trip id="m_64" depart="768.00" from="-296212947" to="-23027940#2" type="motorcycle"/>
+    <trip id="m_65" depart="780.00" from="1557566083#4" to="23027929#3" type="motorcycle"/>
+    <trip id="m_66" depart="792.00" from="-190161627#2" to="-295695860#11" type="motorcycle"/>
+    <trip id="m_67" depart="804.00" from="-158252721#1" to="-23027940#5" type="motorcycle"/>
+    <trip id="m_68" depart="816.00" from="-295695860#12" to="157426089" type="motorcycle"/>
+    <trip id="m_69" depart="828.00" from="-23027940#0" to="-23027940#4" type="motorcycle"/>
+    <trip id="m_70" depart="840.00" from="-1557566082" to="158252721#5" type="motorcycle"/>
+    <trip id="m_71" depart="852.00" from="-23027940#0" to="295695870" type="motorcycle"/>
+    <trip id="m_72" depart="864.00" from="295695860#11" to="-1557566083#6" type="motorcycle"/>
+    <trip id="m_73" depart="876.00" from="-23027940#2" to="190161627#2" type="motorcycle"/>
+    <trip id="m_74" depart="888.00" from="106496495#3" to="23027940#8" type="motorcycle"/>
+    <trip id="m_75" depart="900.00" from="23027952#13" to="-217659244#1" type="motorcycle"/>
+    <trip id="m_76" depart="912.00" from="-1557566083#6" to="-858002775" type="motorcycle"/>
+    <trip id="m_77" depart="924.00" from="-296212947" to="106496501#0" type="motorcycle"/>
+    <trip id="m_78" depart="936.00" from="23027929#0" to="214062136#0" type="motorcycle"/>
+    <trip id="m_79" depart="948.00" from="829970628" to="-158252721#10" type="motorcycle"/>
+    <trip id="m_80" depart="960.00" from="-296212936" to="-295695860#5" type="motorcycle"/>
+    <trip id="m_81" depart="972.00" from="295695860#12" to="-23027952#10" type="motorcycle"/>
+    <trip id="m_82" depart="984.00" from="-159814254#3" to="106496495#4" type="motorcycle"/>
+    <trip id="m_83" depart="996.00" from="-296212947" to="-23027952#7" type="motorcycle"/>
+    <trip id="m_84" depart="1008.00" from="-23027940#5" to="296212936" type="motorcycle"/>
+    <trip id="m_85" depart="1020.00" from="-53349701#5" to="295695860#12" type="motorcycle"/>
+    <trip id="m_86" depart="1032.00" from="1557566083#6" to="-1557566083#1" type="motorcycle"/>
+    <trip id="m_87" depart="1044.00" from="858002775" to="256164023#0" type="motorcycle"/>
+    <trip id="m_88" depart="1056.00" from="53349701#4" to="296212940#0" type="motorcycle"/>
+    <trip id="m_89" depart="1068.00" from="295695860#1" to="-190161627#0" type="motorcycle"/>
+    <trip id="m_90" depart="1080.00" from="106496501#0" to="-23027940#2" type="motorcycle"/>
+    <trip id="m_91" depart="1092.00" from="-296212936" to="-1557566083#3" type="motorcycle"/>
+    <trip id="m_92" depart="1104.00" from="-295695860#9" to="668790058#2" type="motorcycle"/>
+    <trip id="m_93" depart="1116.00" from="-23027946" to="23027940#8" type="motorcycle"/>
+    <trip id="m_94" depart="1128.00" from="-668790058#3" to="-668790058#2" type="motorcycle"/>
+    <trip id="m_95" depart="1140.00" from="1557566084#0" to="217659245#0" type="motorcycle"/>
+    <trip id="m_96" depart="1152.00" from="-158252721#3" to="-295695860#0" type="motorcycle"/>
+    <trip id="m_97" depart="1164.00" from="53349701#4" to="1558098667" type="motorcycle"/>
+    <trip id="m_98" depart="1176.00" from="1557566083#4" to="23027930#1" type="motorcycle"/>
+    <trip id="m_99" depart="1188.00" from="-1118551402" to="157425747#1" type="motorcycle"/>
+    <trip id="m_100" depart="1200.00" from="1313221127" to="295695860#10" type="motorcycle"/>
+    <trip id="m_101" depart="1212.00" from="-158252721#4" to="53349701#1" type="motorcycle"/>
+    <trip id="m_102" depart="1224.00" from="-1557566083#2" to="-217659244#0" type="motorcycle"/>
+    <trip id="m_103" depart="1236.00" from="158252721#11" to="214062136#1" type="motorcycle"/>
+    <trip id="m_104" depart="1248.00" from="-23027940#2" to="-158252721#2" type="motorcycle"/>
+    <trip id="m_105" depart="1260.00" from="295695860#6" to="-23027952#1" type="motorcycle"/>
+    <trip id="m_106" depart="1272.00" from="158252721#11" to="158252721#2" type="motorcycle"/>
+    <trip id="m_107" depart="1284.00" from="-296212942#1" to="157425747#1" type="motorcycle"/>
+    <trip id="m_108" depart="1296.00" from="1557566081" to="296212942#0" type="motorcycle"/>
+    <trip id="m_109" depart="1308.00" from="-214062167" to="217659245#0" type="motorcycle"/>
+    <trip id="m_110" depart="1320.00" from="-23027940#3" to="-476628824" type="motorcycle"/>
+    <trip id="m_111" depart="1332.00" from="214062136#0" to="-295695860#0" type="motorcycle"/>
+    <trip id="m_112" depart="1344.00" from="-256164023#0" to="23027940#0" type="motorcycle"/>
+    <trip id="m_113" depart="1356.00" from="-1557566082" to="106496500#0" type="motorcycle"/>
+    <trip id="m_114" depart="1368.00" from="858002775" to="829970633#2" type="motorcycle"/>
+    <trip id="m_115" depart="1380.00" from="-1557566082" to="-23027940#2" type="motorcycle"/>
+    <trip id="m_116" depart="1392.00" from="-23027946" to="296212940#1" type="motorcycle"/>
+    <trip id="m_117" depart="1404.00" from="295695860#4" to="295695860#3" type="motorcycle"/>
+    <trip id="m_118" depart="1416.00" from="-295695860#6" to="-159814254#2" type="motorcycle"/>
+    <trip id="m_119" depart="1428.00" from="23027952#9" to="217659242" type="motorcycle"/>
+    <trip id="m_120" depart="1440.00" from="158252721#15" to="668790058#2" type="motorcycle"/>
+    <trip id="m_121" depart="1452.00" from="159814254#2" to="-106496495#1" type="motorcycle"/>
+    <trip id="m_122" depart="1464.00" from="23027952#4" to="-295695860#0" type="motorcycle"/>
+    <trip id="m_123" depart="1476.00" from="190161627#1" to="296212942#1" type="motorcycle"/>
+    <trip id="m_124" depart="1488.00" from="-158252721#12" to="-158252721#15" type="motorcycle"/>
+    <trip id="m_125" depart="1500.00" from="-1558098665" to="1557566084#0" type="motorcycle"/>
+    <trip id="m_126" depart="1512.00" from="-23027952#10" to="158252721#12" type="motorcycle"/>
+    <trip id="m_127" depart="1524.00" from="158252721#8" to="-23027952#3" type="motorcycle"/>
+    <trip id="m_128" depart="1536.00" from="106496501#0" to="295695860#9" type="motorcycle"/>
+    <trip id="m_129" depart="1548.00" from="295695860#0" to="-158252721#1" type="motorcycle"/>
+    <trip id="m_130" depart="1560.00" from="-296212947" to="-23027952#7" type="motorcycle"/>
+    <trip id="m_131" depart="1572.00" from="-106496495#0" to="23027940#5" type="motorcycle"/>
+    <trip id="m_132" depart="1584.00" from="158252721#8" to="-23027952#13" type="motorcycle"/>
+    <trip id="m_133" depart="1596.00" from="23027929#5" to="1557566084#0" type="motorcycle"/>
+    <trip id="m_134" depart="1608.00" from="-53349701#1" to="-106496495#2" type="motorcycle"/>
+    <trip id="m_135" depart="1620.00" from="-1557566083#1" to="295695860#4" type="motorcycle"/>
+    <trip id="m_136" depart="1632.00" from="295695860#9" to="1557566083#6" type="motorcycle"/>
+    <trip id="m_137" depart="1644.00" from="23027952#9" to="157425747#1" type="motorcycle"/>
+    <trip id="m_138" depart="1656.00" from="-158252721#15" to="-158252721#3" type="motorcycle"/>
+    <trip id="m_139" depart="1668.00" from="-23027952#8" to="295695860#8" type="motorcycle"/>
+    <trip id="m_140" depart="1680.00" from="23027952#10" to="295695860#12" type="motorcycle"/>
+    <trip id="m_141" depart="1692.00" from="295695860#8" to="-23027940#2" type="motorcycle"/>
+    <trip id="m_142" depart="1704.00" from="-23027940#5" to="-158252721#11" type="motorcycle"/>
+    <trip id="m_143" depart="1716.00" from="23027940#7" to="295695860#4" type="motorcycle"/>
+    <trip id="m_144" depart="1728.00" from="-296212940#0" to="158252721#2" type="motorcycle"/>
+    <trip id="m_145" depart="1740.00" from="-158252721#3" to="296212940#0" type="motorcycle"/>
+    <trip id="m_146" depart="1752.00" from="295695860#13" to="53349701#5" type="motorcycle"/>
+    <trip id="m_147" depart="1764.00" from="23027952#3" to="295695860#4" type="motorcycle"/>
+    <trip id="m_148" depart="1776.00" from="-106496500#0" to="23027929#4" type="motorcycle"/>
+    <trip id="m_149" depart="1788.00" from="-295695860#10" to="296212940#1" type="motorcycle"/>
+</routes>

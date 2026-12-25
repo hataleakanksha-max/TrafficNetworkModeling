@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<additional>
+
+    <rerouter id="road_closure_rerouter" edges="1313221127">
+
+        <interval begin="600" end="1800">
+
+            <closingReroute id="23027930#0" allow="authority"/>
+
+        </interval>
+
+    </rerouter>
+
+</additional>

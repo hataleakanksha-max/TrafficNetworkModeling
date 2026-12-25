@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2026-09-12T13:14:02.697759+05:30 by Eclipse SUMO duarouter 1.27.1
+<duarouterConfiguration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/duarouterConfiguration.xsd">
+
+    <input>
+        <net-file value="network\hadapsar_final.net.xml"/>
+        <additional-files value="data\traffic\vehicle_types.rou.xml"/>
+        <route-files value="data\traffic\test_trips.xml"/>
+    </input>
+
+    <output>
+        <output-file value="data\traffic\test_routes.rou.xml"/>
+    </output>
+
+</duarouterConfiguration>
+-->
+
+<routes xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/routes_file.xsd">
+    <vType id="motorcycle" length="2.10" minGap="1.00" maxSpeed="16.67" speedFactor="normc(1.00,0.10,0.20,2.00)" vClass="motorcycle" guiShape="motorcycle" accel="2.5" decel="4.5" sigma="0.5"/>
+    <vehicle id="test_motorcycle_02" type="motorcycle" depart="20.00">
+        <routeDistribution last="0">
+            <route cost="45.07" probability="1.00000000" edges="1557566083#2 1557566083#3 1557566083#4 106496495#0 106496495#1 106496495#2 106496495#3 -106496500#1 106496501#0"/>
+        </routeDistribution>
+    </vehicle>
+    <vType id="auto" length="3.00" minGap="1.50" maxSpeed="13.89" speedFactor="normc(1.00,0.12,0.20,2.00)" vClass="passenger" guiShape="passenger" accel="1.8" decel="4.0" sigma="0.6"/>
+    <vehicle id="test_auto_05" type="auto" depart="80.00">
+        <routeDistribution last="0">
+            <route cost="74.42" probability="1.00000000" edges="23027952#11 23027952#12 23027952#13 1557566083#1 1557566083#2 1557566083#3 1557566083#4 106496495#0 106496495#1 106496495#2 106496495#3 106496495#4 1118558088 -1118558088"/>
+        </routeDistribution>
+    </vehicle>
+    <vehicle id="test_auto_06" type="auto" depart="100.00">
+        <routeDistribution last="0">
+            <route cost="59.19" probability="1.00000000" edges="-1118553506 23027952#4 23027952#5 -158252721#15 -158252721#14 -158252721#13 -158252721#12 -158252721#11 -159814254#3"/>
+        </routeDistribution>
+    </vehicle>
+    <vehicle id="test_auto_07" type="auto" depart="120.00">
+        <routeDistribution last="0">
+            <route cost="142.15" probability="1.00000000" edges="-53349701#4 -53349701#3 -53349701#2 -53349701#1 23027929#4 23027929#5 1313221127 23027930#0 384667639 384667640#1 295695862#1 295695862#2 -1557566083#8 -1557566083#6 -1557566083#5 106496495#0 106496495#1 106496495#2"/>
+        </routeDistribution>
+    </vehicle>
+    <vehicle id="test_auto_08" type="auto" depart="140.00">
+        <routeDistribution last="0">
+            <route cost="162.47" probability="1.00000000" edges="476628824 23027952#1 23027952#3 23027952#4 23027952#5 -158252721#15 -158252721#14 -158252721#13 -158252721#12 -158252721#11 -158252721#10 -158252721#9 -158252721#8 -158252721#6 -158252721#5 -158252721#4 -158252721#3 106496673#0 256164023#0 1118551402 -1118551402"/>
+        </routeDistribution>
+    </vehicle>
+    <vType id="car" length="5.00" minGap="2.50" maxSpeed="22.22" speedFactor="normc(1.00,0.10,0.20,2.00)" vClass="passenger" guiShape="passenger" accel="2.6" decel="4.5" sigma="0.5"/>
+    <vehicle id="test_car_09" type="car" depart="160.00">
+        <routeDistribution last="0">
+            <route cost="166.90" probability="1.00000000" edges="-296212936 -296212940#0 -296212942#0 214062136#0 214062136#1 -106496673#2 -106496673#0 158252721#3 158252721#4 158252721#5 158252721#6 158252721#8 158252721#9 158252721#10 158252721#11 158252721#12 158252721#13 158252721#14 158252721#15 -23027952#5 -23027952#4 -23027952#3 -23027952#1 -23027952#0 23027952#0 23027952#1"/>
+        </routeDistribution>
+    </vehicle>
+    <vehicle id="test_car_10" type="car" depart="180.00">
+        <routeDistribution last="0">
+            <route cost="126.47" probability="1.00000000" edges="-53349701#5 -53349701#4 -53349701#3 -53349701#2 -53349701#1 23027929#4 23027929#5 1313221127 23027930#0 384667639 384667640#1 295695862#1 -295695860#14 -295695860#13 -295695860#12 -295695860#11 -295695860#10 -295695860#9 -295695860#8 -295695860#7 295695860#7 295695860#8 295695860#9 295695860#10"/>
+        </routeDistribution>
+    </vehicle>
+</routes>
